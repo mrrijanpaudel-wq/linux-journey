@@ -107,7 +107,7 @@ Nothing fancy, just what I practiced hands-on. 👇
 → .bashrc stores your shell setup
 → source applies changes without restarting
 
-Next up: NGINX, deployment, and shell scripting. 🚀
+
 
 What Linux command saved you the most time? Tell me below 👇
 
